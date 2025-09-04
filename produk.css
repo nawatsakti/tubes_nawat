@@ -1,0 +1,282 @@
+
+*{
+   
+    margin: 0;
+    padding: 0;
+}
+
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.4rem 7%;
+    background-color: rgba(228, 220, 220, 0.9);
+    border-bottom: 1px solid saddlebrown;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 9999;
+    text-decoration: none;
+}
+.navbar .navbar-logo{
+    font-size: 2rem;
+    font-weight: 900;
+    color: rgb(20, 20, 20);
+    text-decoration: none;
+}
+.navbar .navbar-logo span{
+    color: rgb(131, 107, 1);
+}
+.navbar .navbar-nav a{
+    display: inline-block;
+    margin: 0 1rem;
+    font-size: 1.2rem;
+    color: black;
+    text-decoration: none;
+
+}
+.navbar .navbar-nav a:hover{
+    color: rgb(131, 107, 1) ;
+}
+.navbar .navbar-nav a::after{
+    content: '';
+    display: block;
+    padding-bottom: 0.5rem;
+    border-bottom: 0.1rem solid rgb(131, 107, 1) ;
+    transform: scaleX(0);
+    transition: 0.2s linear;
+}
+.navbar .navbar-nav a:hover::after{
+    transform: scaleX(1);
+}
+.navbar .navbar-extra a{
+    margin: 0 0.5rem;
+    color: black;
+}
+.navbar .navbar-extra a:hover{
+    color: rgb(131, 107, 1) ;
+}
+
+#hamburger-menu{
+    display: none;
+}
+
+
+
+/*wrapper */
+.wrapper {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    background-image: url(img/JUDUL.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+   
+}
+.wrapper::after {
+    position: absolute;
+    content: '';
+    display: block;
+    width: 100%;
+    height: 28%;
+    bottom: 0;
+    background: linear-gradient(0deg, rgba(245,245,245,1)8%, rgba(129, 12, 197, 0)55%);
+
+
+}
+.wrapper .content{
+    padding: 1.4rem 7%;
+    max-width: 60rem;
+}
+.wrapper .content h1{
+    font-size: 5em;
+    color: whitesmoke;
+    line-height: 1.2;
+    text-shadow: 1px 1px 3px rgba(3, 3, 3, 0.5);
+    text-align: start
+
+}
+/*.wrapper .content h1 span{
+    color: rgb(131, 107, 1) ;
+
+} */
+.wrapper .content p{
+    font-size: 2rem;
+    margin-top: 1rem;
+   color: rgb(255, 252, 252);
+    text-shadow: 2px 2px 3px 1px rgba(0, 0, 0, 0,1);
+    mix-blend-mode: difference;
+    
+   
+}
+
+
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+}
+
+.produk-info {
+    background: #f9f9f9;
+    padding: 15px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+  
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+textarea,
+select {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-sizing: border-box;
+ 
+    cursor: default;    /* Ubah kursor ke panah (opsional) */
+    /* pointer-events: none;  (Jika ingin nonaktifkan klik) */
+  
+}
+
+textarea {
+    height: 100px;
+    
+    cursor: default; 
+   
+}
+
+.submit-btn {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    width: 100%;
+}
+
+.submit-btn:hover {
+    background-color: #45a049;
+}
+
+@media (max-width: 1366px){
+    html {
+        font-size: 100%;
+    }
+
+}
+
+
+/* hp*/
+@media (max-width: 450px){
+    html {
+        font-size: 55%;
+    }
+
+}
+
+
+/* tablet */
+@media (max-width: 768px){
+    html {
+        font-size: 65%;
+    }
+
+    #hamburger-menu{
+        display: inline-block;
+    }
+
+    .navbar .navbar-nav{
+        position: absolute;
+        top: 100%;
+        right: -100%;
+        background-color: black;
+        width: 30rem;
+        height: 100vh;
+        transition: 0.3s;
+    
+    }
+    .navbar .navbar-nav.active{
+        right: 0;
+    }
+    .navbar .navbar-nav a{
+        color: antiquewhite;
+        display: block;
+        margin: 1.5rem;
+        padding: 0.5rem;
+        font-size: 2rem;
+    }
+    .navbar .navbar-nav a::after{
+        transform-origin: 0 0;
+    }
+    .navbar .navbar-nav a:hover::after{
+        transform: scaleX(0.3);
+
+    }
+    .navbar .search-form{
+        width: 80%;
+        right: 2rem;
+    }
+    
+    /* ABOUT START*/
+    .about .row{
+        flex-wrap: wrap;
+    }
+    .about .row .about-img img{
+        object-fit: cover;
+        object-position: center;
+    }
+    .about .row .content{
+        padding: 0;
+    }
+    .about .row .content P{
+        font-size: 1.5rem;
+    }
+    .about .row .content{
+        margin-top: 1rem;
+        font-size: 2rem;
+    }
+
+    /*ABOUT END */
+
+    
+    .produk p{
+        font-size: 1.2rem;
+    }
+    .kontak .row{
+        flex-wrap: wrap;
+    }
+    .kontak .row .maps{
+        height: 30rem;
+    }
+    .box-conten{
+        flex-wrap: wrap;
+    }
+
+}
